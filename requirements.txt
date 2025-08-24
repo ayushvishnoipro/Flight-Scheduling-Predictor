@@ -1,0 +1,17 @@
+pandas
+numpy
+pyyaml
+scikit-learn
+joblib
+matplotlib
+seaborn
+networkx
+streamlit
+python-dotenv
+requests
+pyarrow
+tqdm
+openai
+plotly
+fpdf
+reportlab
